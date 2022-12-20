@@ -1,4 +1,4 @@
 - [部署方式](https://github.com/zzzzbw/Fame/wiki/部署方式)
 - [开发文档](https://github.com/zzzzbw/Fame/wiki/开发文档)
 - [常见问题](https://github.com/zzzzbw/Fame/wiki/常见问题)
-- [版本升级](https://github.com/zzzzbw/Fame/wiki/版本升级)
+- [版本升级](https://github.com/zzzzbw/Fame/wiki/升级须知)
